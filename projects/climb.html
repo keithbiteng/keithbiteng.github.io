@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIMB: Six-DOF inchworm robot arm | Keith Biteng</title>
+<meta name="description" content="An inchworm-style arm that moves along trusses by gripping with one end, swinging, and gripping with the other. Either end can also pick things up.">
+<meta property="og:title" content="CLIMB: Six-DOF inchworm robot arm | Keith Biteng">
+<meta property="og:description" content="An inchworm-style arm that moves along trusses by gripping with one end, swinging, and gripping with the other. Either end can also pick things up.">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="mark" href="../index.html">Keith Biteng</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../resume/Keith_Biteng_resume.pdf">Resume</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<section class="p-hero"><div class="wrap">
+<ul class="decoder" aria-label="CLIMB: Clamp-to-clamp Locomoting Inchworm Manipulator for Beams"><li><span class="l" aria-hidden="true">C</span><span class="w">Clamp-to-clamp</span></li><li><span class="l" aria-hidden="true">L</span><span class="w">Locomoting</span></li><li><span class="l" aria-hidden="true">I</span><span class="w">Inchworm</span></li><li><span class="l" aria-hidden="true">M</span><span class="w">Manipulator</span></li><li><span class="l" aria-hidden="true">B</span><span class="w"><small>for</small>Beams</span></li></ul>
+<div>
+<h1>Six-DOF inchworm robot arm</h1>
+<p class="summary">An inchworm-style arm that moves along trusses by gripping with one end, swinging, and gripping with the other. Either end can also pick things up.</p>
+<dl class="meta"><dt>Context</dt><dd>Personal research project</dd><dt>My role</dt><dd>Mechanical design, systems engineering, actuator selection, prototyping</dd><dt>Tools</dt><dd>CAD, 3D printing, micro servos</dd></dl>
+</div>
+</div></section>
+<div class="wrap" style="margin-top:clamp(2rem,5vw,3.5rem)"><figure class="lead-fig"><div class="frame" data-file="../assets/img/climb/hero.jpg"><img src="../assets/img/climb/hero.jpg" alt="Top-level CAD assembly" loading="lazy" onerror="this.remove()"></div></figure></div>
+<div class="p-body"><div class="wrap">
+<section class="p-sec"><h2>The idea</h2><div class="txt"><p>Robots that work on large structures, like trusses in space or on tall towers, need a way to move along them without wheels or a track. An inchworm does it with two grippers and a body in between, so I built that.</p></div></section><section class="p-sec"><h2>Design</h2><div class="txt"><p>The arm is built from modular 2-DOF joint units for six degrees of freedom in total, with identical grappling end effectors on both ends. Since both ends match, either one can be the anchor and either one can be the hand.</p><p>The body is fully 3D printed to keep iterations fast and cheap, and the first prototype runs on low-cost micro servos.</p></div></section><section class="p-sec"><h2>Prototype 1</h2><div class="txt"><p>The end effectors held the arm&#x27;s cantilevered body weight, so the gripping concept worked.</p><p>The prototype as a whole failed, and the lessons were all about actuators.</p><p class="todo">TODO: Describe what actually happened: which joint gave out, under what pose, and the torque it needed compared to what the servo delivered.</p></div></section><section class="p-sec"><h2>What I took away</h2><div class="txt"><ul><li>Stall torque on a datasheet is not the torque you can use continuously.</li><li>An inchworm carries its own body on every step, so it needs actuators with a very high torque-to-weight ratio.</li><li>Actuator choice ended up setting the limits for the whole system.</li></ul></div></section><section class="p-sec"><h2>Next</h2><div class="txt"><p class="todo">TODO: Plan for prototype 2 (actuator choice, gearing, weight targets).</p></div></section><section class="p-sec"><h2>Gallery</h2><div class="gallery"><figure><div class="frame" data-file="../assets/img/climb/cad-assembly.jpg"><img src="../assets/img/climb/cad-assembly.jpg" alt="Top-level CAD assembly" loading="lazy" onerror="this.remove()"></div><figcaption>Top-level CAD assembly</figcaption></figure><figure><div class="frame" data-file="../assets/img/climb/prototype-1.jpg"><img src="../assets/img/climb/prototype-1.jpg" alt="Assembled prototype 1" loading="lazy" onerror="this.remove()"></div><figcaption>Assembled prototype 1</figcaption></figure></div></section>
+<nav class="next" aria-label="More projects"><a href="swish.html"><span class="dir">Previous</span><span class="acr">SWISH</span></a><a href="strain.html" style="text-align:right"><span class="dir">Next</span><span class="acr">STRAIN</span></a></nav>
+</div></div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<div class="links">
+<a href="mailto:k.biteng12@gmail.com">k.biteng12@gmail.com</a>
+<a href="https://www.linkedin.com/in/keithbiteng">LinkedIn</a>
+<a href="../resume/Keith_Biteng_resume.pdf">Resume (PDF)</a>
+</div>
+<small>Austin, TX</small>
+</div></footer>
+</body>
+</html>

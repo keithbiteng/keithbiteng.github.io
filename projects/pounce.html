@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POUNCE: Redesigned spinning cat toy | Keith Biteng</title>
+<meta name="description" content="A redesign of a mat-style spinning cat toy. The arm now hops over a bump in its track at random speeds, so it moves less like a machine and more like prey.">
+<meta property="og:title" content="POUNCE: Redesigned spinning cat toy | Keith Biteng">
+<meta property="og:description" content="A redesign of a mat-style spinning cat toy. The arm now hops over a bump in its track at random speeds, so it moves less like a machine and more like prey.">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="mark" href="../index.html">Keith Biteng</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../resume/Keith_Biteng_resume.pdf">Resume</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<section class="p-hero"><div class="wrap">
+<ul class="decoder" aria-label="POUNCE: Prey-like Orbiting Unit for Natural Cat Engagement"><li><span class="l" aria-hidden="true">P</span><span class="w">Prey-like</span></li><li><span class="l" aria-hidden="true">O</span><span class="w">Orbiting</span></li><li><span class="l" aria-hidden="true">U</span><span class="w">Unit</span></li><li><span class="l" aria-hidden="true">N</span><span class="w"><small>for</small>Natural</span></li><li><span class="l" aria-hidden="true">C</span><span class="w">Cat</span></li><li><span class="l" aria-hidden="true">E</span><span class="w">Engagement</span></li></ul>
+<div>
+<h1>Redesigned spinning cat toy</h1>
+<p class="summary">A redesign of a mat-style spinning cat toy. The arm now hops over a bump in its track at random speeds, so it moves less like a machine and more like prey.</p>
+<dl class="meta"><dt>Context</dt><dd>Product design course, UT Austin</dd><dt>My role</dt><dd>Solo: needfinding, concept selection, mechanism, electronics, prototyping</dd><dt>When</dt><dd>Fall 2026</dd><dt>Tools</dt><dd>ESP32, BLE, 3D printing, House of Quality, weighted decision matrices</dd></dl>
+</div>
+</div></section>
+<div class="wrap" style="margin-top:clamp(2rem,5vw,3.5rem)"><figure class="lead-fig"><div class="frame" data-file="../assets/img/pounce/hero.jpg"><img src="../assets/img/pounce/hero.jpg" alt="POUNCE prototype" loading="lazy" onerror="this.remove()"></div></figure></div>
+<div class="p-body"><div class="wrap">
+<section class="p-sec"><h2>The problem</h2><div class="txt"><p>Cat owners told me their spinning toys lose the cat&#x27;s interest fast. The motion is too regular, the battery dies, you have to start it by hand, and the base slides around. I ran 7 interviews, observed 5 owners with the existing toy, and surveyed 31 people, which gave 38 weighted customer needs.</p></div></section><section class="p-sec"><h2>Choosing a direction</h2><div class="txt"><p>I turned those needs into engineering requirements with a full House of Quality (27 needs by 29 requirements). Weighted decision matrices picked spin plus jump as the movement concept, and a bump in the track as the jump mechanism. That one scored best on reliability, safety, and simplicity.</p></div></section><section class="p-sec"><h2>The prototype</h2><div class="txt"><p>The arm rides around a track with a single bump. At the pivot is a perpendicular bearing, so when the arm hits the bump it hops up and over. An elastic tip keeps the lure moving after each hop.</p><p>A DC motor driven by an ESP32 sets the speed, and I control it from a phone over Bluetooth Low Energy. Firmware changes speed at random so the cat can&#x27;t predict when the next hop comes. Rubber feet stop the base from sliding.</p></div></section><section class="p-sec"><h2>Next</h2><div class="txt"><p>The beta plan adds a servo-driven cam for different bump modes, adjustable bump height, measured jump height and trigger speed, a 45 dB noise target, and play tests with more cats and owners.</p></div></section><section class="p-sec"><h2>Full process</h2><div class="txt"><p><a class="btn line-dark" href="../pounce/index.html">See the full design portfolio for POUNCE</a></p></div></section><section class="p-sec"><h2>Gallery</h2><div class="gallery"><figure><div class="frame" data-file="../assets/img/pounce/prototype.jpg"><img src="../assets/img/pounce/prototype.jpg" alt="Current prototype: looks-like housing with the iterated jump" loading="lazy" onerror="this.remove()"></div><figcaption>Current prototype: looks-like housing with the iterated jump</figcaption></figure><figure><div class="frame" data-file="../assets/img/pounce/proof-of-concept.jpg"><img src="../assets/img/pounce/proof-of-concept.jpg" alt="Hand-cranked proof of concept for the jump" loading="lazy" onerror="this.remove()"></div><figcaption>Hand-cranked proof of concept for the jump</figcaption></figure></div></section>
+<nav class="next" aria-label="More projects"><a href="stand.html"><span class="dir">Previous</span><span class="acr">STAND</span></a><a href="swish.html" style="text-align:right"><span class="dir">Next</span><span class="acr">SWISH</span></a></nav>
+</div></div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<div class="links">
+<a href="mailto:k.biteng12@gmail.com">k.biteng12@gmail.com</a>
+<a href="https://www.linkedin.com/in/keithbiteng">LinkedIn</a>
+<a href="../resume/Keith_Biteng_resume.pdf">Resume (PDF)</a>
+</div>
+<small>Austin, TX</small>
+</div></footer>
+</body>
+</html>

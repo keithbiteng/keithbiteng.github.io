@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWISH: Autonomous basketball-shooting robot | Keith Biteng</title>
+<meta name="description" content="A fully autonomous robot that finds its shooting spot, aims at the basket, and scores with nobody touching it. Built for a competitive mechatronics course.">
+<meta property="og:title" content="SWISH: Autonomous basketball-shooting robot | Keith Biteng">
+<meta property="og:description" content="A fully autonomous robot that finds its shooting spot, aims at the basket, and scores with nobody touching it. Built for a competitive mechatronics course.">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="mark" href="../index.html">Keith Biteng</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../resume/Keith_Biteng_resume.pdf">Resume</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<section class="p-hero"><div class="wrap">
+<ul class="decoder" aria-label="SWISH: Servo Whipped IR Sighted Hooper"><li><span class="l" aria-hidden="true">S</span><span class="w">Servo</span></li><li><span class="l" aria-hidden="true">W</span><span class="w">Whipped</span></li><li><span class="l" aria-hidden="true">I</span><span class="w">IR</span></li><li><span class="l" aria-hidden="true">S</span><span class="w">Sighted</span></li><li><span class="l" aria-hidden="true">H</span><span class="w">Hooper</span></li></ul>
+<div>
+<h1>Autonomous basketball-shooting robot</h1>
+<p class="summary">A fully autonomous robot that finds its shooting spot, aims at the basket, and scores with nobody touching it. Built for a competitive mechatronics course.</p>
+<dl class="meta"><dt>Context</dt><dd>Mechatronics course competition</dd><dt>My role</dt><dd>Mechanical design lead: mechanisms, sensor integration, systems</dd><dt>Tools</dt><dd>MotionGen, 3D printing, Raspberry Pi, Arduino A-Star</dd></dl>
+</div>
+</div></section>
+<div class="wrap" style="margin-top:clamp(2rem,5vw,3.5rem)"><figure class="lead-fig"><div class="frame" data-file="../assets/img/swish/hero.jpg"><img src="../assets/img/swish/hero.jpg" alt="SWISH, ready for competition" loading="lazy" onerror="this.remove()"></div></figure></div>
+<div class="p-body"><div class="wrap">
+<section class="p-sec"><h2>The problem</h2><div class="txt"><p>The robot had to find a shooting position by itself, aim, and score again and again with nobody touching it. Every extra motor or sensor was one more thing to control and one more thing that could fail.</p></div></section><section class="p-sec"><h2>Launcher</h2><div class="txt"><p>A servo-driven six-bar linkage works like a catapult: it lifts the ball, then flicks it toward the hoop. I refined the motion path in MotionGen and sized the linkage with hand calculations around a 40 kg·cm servo.</p><p>From there it was print, test, adjust. The shot got repeatable through several rounds of 3D-printed prototypes, not in CAD.</p></div></section><section class="p-sec"><h2>Feeder</h2><div class="txt"><p>The feeder holds 10 balls and has no motor and no sensor. It&#x27;s mechanically tied to the launcher&#x27;s motion, so every shot cycle drops the next ball into place. That took a whole actuator and its control logic out of the robot.</p></div></section><section class="p-sec"><h2>Sensing and control</h2><div class="txt"><p>A Raspberry Pi runs autonomy and a finite-state machine. An Arduino A-Star handles low-level motor control with PID velocity loops.</p><p>One time-of-flight sensor does a 360° scan to home the robot to its shooting position. Three IR sensors take over for final alignment on the basket.</p></div></section><section class="p-sec"><h2>Specs</h2><div class="txt"><dl class="specs"><dt>Launcher</dt><dd>Servo-driven six-bar catapult</dd><dt>Servo</dt><dd>40 kg·cm</dd><dt>Magazine</dt><dd>10 balls, fully passive feed</dd><dt>Sensors</dt><dd>1 time-of-flight, 3 IR</dd><dt>Compute</dt><dd>Raspberry Pi (high level), Arduino A-Star (motors)</dd><dt>Control</dt><dd>Finite-state machine, PID velocity control</dd></dl></div></section><section class="p-sec"><h2>Results</h2><div class="txt"><p class="todo">TODO: Add numbers here: shot accuracy over N attempts, competition placement, cycle time per shot.</p></div></section><section class="p-sec"><h2>What I took away</h2><div class="txt"><ul><li>Build the physical prototype early. Motion and failure modes looked different on the bench than in CAD.</li><li>A passive mechanism can beat a motorized one when it removes a whole control problem.</li><li>The robot only worked once the mechanism, sensors, and code were designed around each other.</li></ul></div></section><section class="p-sec"><h2>Gallery</h2><div class="gallery"><figure><div class="frame" data-file="../assets/img/swish/cad-assembly.jpg"><img src="../assets/img/swish/cad-assembly.jpg" alt="Top-level CAD assembly" loading="lazy" onerror="this.remove()"></div><figcaption>Top-level CAD assembly</figcaption></figure><figure><div class="frame" data-file="../assets/img/swish/catapult-cad.jpg"><img src="../assets/img/swish/catapult-cad.jpg" alt="Catapult shooting mechanism in CAD" loading="lazy" onerror="this.remove()"></div><figcaption>Catapult shooting mechanism in CAD</figcaption></figure><figure><div class="frame" data-file="../assets/img/swish/catapult-prototype.jpg"><img src="../assets/img/swish/catapult-prototype.jpg" alt="Assembled catapult prototype" loading="lazy" onerror="this.remove()"></div><figcaption>Assembled catapult prototype</figcaption></figure></div></section>
+<nav class="next" aria-label="More projects"><a href="pounce.html"><span class="dir">Previous</span><span class="acr">POUNCE</span></a><a href="climb.html" style="text-align:right"><span class="dir">Next</span><span class="acr">CLIMB</span></a></nav>
+</div></div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<div class="links">
+<a href="mailto:k.biteng12@gmail.com">k.biteng12@gmail.com</a>
+<a href="https://www.linkedin.com/in/keithbiteng">LinkedIn</a>
+<a href="../resume/Keith_Biteng_resume.pdf">Resume (PDF)</a>
+</div>
+<small>Austin, TX</small>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STAND: DIY telescoping standing-desk actuator | Keith Biteng</title>
+<meta name="description" content="A low-cost telescoping linear actuator that turns a normal desk into a standing desk, printed almost entirely on a consumer 3D printer.">
+<meta property="og:title" content="STAND: DIY telescoping standing-desk actuator | Keith Biteng">
+<meta property="og:description" content="A low-cost telescoping linear actuator that turns a normal desk into a standing desk, printed almost entirely on a consumer 3D printer.">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="mark" href="../index.html">Keith Biteng</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../resume/Keith_Biteng_resume.pdf">Resume</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<section class="p-hero"><div class="wrap">
+<ul class="decoder" aria-label="STAND: Staged Telescoping Actuator for Normal Desks"><li><span class="l" aria-hidden="true">S</span><span class="w">Staged</span></li><li><span class="l" aria-hidden="true">T</span><span class="w">Telescoping</span></li><li><span class="l" aria-hidden="true">A</span><span class="w">Actuator</span></li><li><span class="l" aria-hidden="true">N</span><span class="w"><small>for</small>Normal</span></li><li><span class="l" aria-hidden="true">D</span><span class="w">Desks</span></li></ul>
+<div>
+<h1>DIY telescoping standing-desk actuator</h1>
+<p class="summary">A low-cost telescoping linear actuator that turns a normal desk into a standing desk, printed almost entirely on a consumer 3D printer.</p>
+<dl class="meta"><dt>Context</dt><dd>Personal project</dd><dt>My role</dt><dd>Mechanical design, systems engineering, prototyping, testing</dd><dt>Tools</dt><dd>SolidWorks, FDM 3D printing, Arduino</dd></dl>
+</div>
+</div></section>
+<div class="wrap" style="margin-top:clamp(2rem,5vw,3.5rem)"><figure class="lead-fig"><div class="frame" data-file="../assets/img/stand/hero.jpg"><img src="../assets/img/stand/hero.jpg" alt="The finished telescoping actuator" loading="lazy" onerror="this.remove()"></div></figure></div>
+<div class="p-body"><div class="wrap">
+<section class="p-sec"><h2>The problem</h2><div class="txt"><p>Standing desk frames cost a lot, and regular linear actuators can&#x27;t give a long stroke without being as long as the stroke itself. I wanted a cheap actuator that collapses short and extends far, and that anyone with a consumer 3D printer could make.</p></div></section><section class="p-sec"><h2>How it works</h2><div class="txt"><p>A low-power DC motor drives a gear reduction I sized by hand, which turns a custom multi-stage telescoping screw. Each stage threads out of the one before it, so the actuator extends much farther than its collapsed length.</p><p>Nearly everything is printed, including the screws, nuts, and alignment features. An Arduino controls the motor.</p><p class="todo">TODO: Add stroke length, collapsed height, travel speed, and total cost.</p></div></section><section class="p-sec"><h2>Specs</h2><div class="txt"><dl class="specs"><dt>Load rating</dt><dd>160 lb total, 80 lb per actuator</dd><dt>Drive</dt><dd>Low-power DC motor with calculated gear reduction</dd><dt>Mechanism</dt><dd>Multi-stage telescoping screw</dd><dt>Build</dt><dd>Nearly fully 3D printed, including screws and nuts</dd><dt>Control</dt><dd>Arduino</dd></dl></div></section><section class="p-sec"><h2>Testing</h2><div class="txt"><p>I checked load capacity under both static and moving loads. Friction and tolerance stack-up across the stages were the main problems, and I worked them down by adjusting tolerances one iteration at a time.</p></div></section><section class="p-sec"><h2>What I took away</h2><div class="txt"><ul><li>In a multi-stage mechanism, tolerance stack-up decides how well it runs.</li><li>Friction problems rarely show up in CAD. They show up in the first test.</li><li>Working on a tight budget forced me to really understand the mechanics instead of buying my way out.</li></ul></div></section><section class="p-sec"><h2>Gallery</h2><div class="gallery"><figure><div class="frame" data-file="../assets/img/stand/cad-assembly.jpg"><img src="../assets/img/stand/cad-assembly.jpg" alt="Top-level CAD assembly" loading="lazy" onerror="this.remove()"></div><figcaption>Top-level CAD assembly</figcaption></figure><figure><div class="frame" data-file="../assets/img/stand/cross-section.jpg"><img src="../assets/img/stand/cross-section.jpg" alt="Cross section showing the telescoping screw stages" loading="lazy" onerror="this.remove()"></div><figcaption>Cross section showing the telescoping screw stages</figcaption></figure></div></section>
+<nav class="next" aria-label="More projects"><a href="unfold.html"><span class="dir">Previous</span><span class="acr">UNFOLD</span></a><a href="pounce.html" style="text-align:right"><span class="dir">Next</span><span class="acr">POUNCE</span></a></nav>
+</div></div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<div class="links">
+<a href="mailto:k.biteng12@gmail.com">k.biteng12@gmail.com</a>
+<a href="https://www.linkedin.com/in/keithbiteng">LinkedIn</a>
+<a href="../resume/Keith_Biteng_resume.pdf">Resume (PDF)</a>
+</div>
+<small>Austin, TX</small>
+</div></footer>
+</body>
+</html>
